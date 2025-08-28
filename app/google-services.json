@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140403768457",
+    "project_id": "resincalc-6caf3",
+    "storage_bucket": "resincalc-6caf3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140403768457:android:bb54f755aff992a2f6da58",
+        "android_client_info": {
+          "package_name": "com.sare.asistan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqRmtjoX-RNpE4ylnRjr4kJQUIF_IwE_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
